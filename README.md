@@ -2,8 +2,8 @@
 
 # Force2Act: A Force-Aware Visuomotor Policy for Generalizable Compliant Robot Manipulation
 
-Keerthi Vasan Murugan<sup>1</sup>,
-Fangguo Zhao<sup>1,2</sup>,
+[Keerthi Vasan Murugan](https://kv-murugan.github.io/)<sup>1</sup>,
+[Fangguo Zhao](https://zhaofangguo.github.io/homepage/)<sup>1,2</sup>,
 [Jiafei Duan](https://jiafei1224.github.io/)<sup>1,*</sup>
 
 <sup>1</sup>National University of Singapore &nbsp; <sup>2</sup>Zhejiang University &nbsp; <sup>*</sup>Corresponding author
